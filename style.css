@@ -1,0 +1,91 @@
+        body {
+            font-family: Tahoma, sans-serif;
+            background-color: #0135d2;
+            margin: 0;
+            padding: 40px 15px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #ffffff;
+            font-size: 26px;
+        }
+
+        form {
+            max-width: 420px;
+            margin: 0 auto;
+            background-color: #ffffff;
+            padding: 30px 35px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+            font-weight: bold;
+            color: #333333;
+        }
+        input[type="text"],
+        input[type="email"],
+        select {
+            width: 100%;
+            padding: 10px 12px;
+            margin-top: 6px;
+            font-size: 15px;
+            border: 1px solid #cccccc;
+            border-radius: 6px;
+            box-sizing: border-box;
+            background-color: #ffffff;
+        }
+
+        input[type="text"]:focus,
+        input[type="email"]:focus,
+        select:focus {
+            border-color: #2563eb;
+            outline: none;
+        }
+
+        input[type="radio"] + label {
+            font-weight: normal;
+            margin-right: 15px;
+        }
+
+        button {
+            width: 100%;
+            padding: 11px;
+            margin-top: 10px;
+            font-size: 15px;
+            border-radius: 6px;
+            cursor: pointer;
+        }
+
+        button[type="submit"] {
+            background-color: #2563eb;
+            color: #ffffff;
+            border: none;
+        }
+
+        button[type="reset"] {
+            background-color: #e5e7eb;
+            color: #333333;
+            border: none;
+        }
+
+        button[type="button"] {
+            background-color: #ffffff;
+            color: #2563eb;
+            border: 1px solid #2563eb;
+        }
+
+        button:hover {
+            opacity: 0.85;
+        }
+       .admin-bar {
+            text-align: right;
+            font-weight: normal;
+            font-size: 14px;
+            color: #555555;
+            margin: 0 0 20px;
+            padding-bottom: 12px;
+            border-bottom: 1px solid #e5e7eb;
+        }
+        .admin-bar a {
+            color: #b42318;
+            text-decoration: none;
+        }
